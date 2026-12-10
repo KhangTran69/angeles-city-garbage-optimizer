@@ -28,6 +28,20 @@ This feature enables scientific comparison between:
 2. Record via Geo Tracker
 3. Compare against both baseline and optimized
 
+### Match collection conditions before comparing
+
+Use authorized trip records from the city or collection operator. Record the depot and
+disposal stops, ordered collection stops, the truck's usable capacity, and the
+measured load from weighbridge or collection records. Use route codes in the
+comparison and keep raw GPX files and original weight records in approved storage.
+
+For each pair, compare runs that cover the same stops with the same depot, disposal
+rules, and truck capacity. Record the weight, distance, elapsed time, and missed
+stops for each run. Label the optimizer's distance as planned and a completed GPX
+trace's distance as observed. Report unmatched or incomplete runs separately.
+Keep fuel and cost projections labeled as estimates unless the operator supplies
+matched fuel and cost records.
+
 ## How to Use
 
 ### 1. Upload GPX Files
